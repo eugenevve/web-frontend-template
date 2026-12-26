@@ -1,0 +1,26 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-s);
+  padding: var(--spacing-s) var(--spacing-m);
+  border-radius: var(--spacing-s);
+  background: var(--content-gray-dark);
+  cursor: default;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon svg {
+  width: var(--spacing-l);
+  height: var(--spacing-l);
+  fill: var(--content-primary);
+}
+
+.title {
+  text-align: center;
+}

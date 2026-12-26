@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-s);
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--spacing-s);
+  overflow-x: auto;
+}
+
+.content::-webkit-scrollbar {
+  display: none;
+}
+
+.iconLeft {
+  transform: rotate(90deg);
+}
+
+.iconRight {
+  transform: rotate(-90deg);
+}

@@ -1,0 +1,24 @@
+:root {
+  --size: calc(var(--spacing-xl) + var(--spacing-xs));
+}
+
+.container {
+  max-width: var(--size);
+  min-width: var(--size);
+  max-height: var(--size);
+  min-height: var(--size);
+  border: var(--spacing-xs) solid var(--content-gray-light);
+  border-top: var(--spacing-xs) solid transparent;
+  border-radius: 50%;
+  animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

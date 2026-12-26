@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  gap: var(--spacing-m);
+}
+
+.pages {
+  display: flex;
+  gap: var(--spacing-s);
+}
+
+.ellipsis {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: var(--control-size-action);
+  min-height: var(--control-size-action);
+}
+
+.pageButton {
+  min-width: var(--control-size-action);
+}
+
+.chevronLeft {
+  transform: rotate(90deg);
+}
+
+.chevronRight {
+  transform: rotate(270deg);
+}

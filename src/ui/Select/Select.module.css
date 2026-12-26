@@ -1,0 +1,111 @@
+body:has(select:open) {
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+.label {
+  font-size: var(--font-size-m);
+}
+
+.content {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.select {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--control-size-action);
+  padding: 0 var(--spacing-m);
+  border: none;
+  border-radius: var(--spacing-m);
+  outline: var(--border-primary);
+  outline-offset: var(--outline-offset);
+  background: var(--content-gray-dark);
+  color: var(--content-primary);
+  font-size: var(--font-size-m);
+  font-family: var(--font-family);
+  cursor: pointer;
+}
+
+.select:open {
+  outline: var(--border-secondary);
+}
+
+.error {
+  outline: var(--spacing-xs) solid var(--red);
+}
+
+.error:open {
+  outline: var(--spacing-xs) solid var(--red);
+}
+
+.disabled {
+  cursor: not-allowed;
+}
+
+.select:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  right: var(--spacing-m);
+  width: var(--spacing-l);
+  height: var(--spacing-l);
+  fill: var(--content-primary);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Option */
+@supports (appearance: base-select) {
+  .select,
+  .select::picker(select) {
+    appearance: base-select;
+  }
+
+  .select::picker-icon {
+    display: none;
+  }
+
+  .select::picker(select) {
+    margin-block: var(--spacing-s);
+    padding: var(--spacing-s);
+    border-radius: var(--spacing-l);
+    color: var(--content-primary);
+    outline: var(--border-primary);
+    outline-offset: var(--outline-offset);
+  }
+
+  .select option {
+    margin-block: var(--spacing-s);
+    display: flex;
+    gap: var(--spacing-s);
+    min-height: var(--control-size-action);
+    padding: 0 var(--spacing-m);
+    border-radius: var(--spacing-m);
+    cursor: pointer;
+  }
+
+  .select option:hover {
+    background: var(--content-gray-dark);
+    color: var(--white-primary);
+  }
+
+  .select option:checked {
+    background: var(--content-gray-dark);
+    color: var(--white-primary);
+  }
+}

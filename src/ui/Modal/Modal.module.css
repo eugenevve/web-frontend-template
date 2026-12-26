@@ -1,0 +1,61 @@
+body:has(.overlay) {
+  overflow: hidden;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--blackout);
+  z-index: var(--z-base);
+}
+
+.container {
+  max-width: 98%;
+  max-height: 98%;
+  display: flex;
+  flex-direction: column;
+  border: var(--border-primary);
+  border-radius: var(--spacing-l);
+  background: var(--background-primary);
+  overflow-y: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-m);
+  width: 100%;
+  height: var(--control-size-header);
+  padding: var(--spacing-s);
+  padding-left: max(var(--spacing-s), env(safe-area-inset-left));
+  padding-right: max(var(--spacing-s), env(safe-area-inset-right));
+  border-bottom: var(--border-primary);
+  background: var(--background-secondary);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-s);
+  overflow-y: auto;
+  padding: var(--spacing-s) var(--spacing-m);
+  padding-left: max(var(--spacing-s), env(safe-area-inset-left));
+  padding-right: max(var(--spacing-s), env(safe-area-inset-right));
+  padding-bottom: max(var(--spacing-s), env(safe-area-inset-bottom));
+}
+
+@media (width <= 1024px) {
+  .container {
+    max-width: 100%;
+    min-width: 100%;
+    max-height: 100%;
+    min-height: 100%;
+    border: 0;
+    border-radius: 0;
+  }
+}

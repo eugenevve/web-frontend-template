@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+.label {
+  font-size: var(--font-size-m);
+}
+
+.content {
+  position: relative;
+  width: calc(var(--control-size-action) * 7);
+}
+
+.cells {
+  display: grid;
+  gap: var(--spacing-s);
+}
+
+.cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: var(--control-size-action);
+  border-radius: var(--spacing-m);
+  outline: var(--border-primary);
+  outline-offset: var(--outline-offset);
+  background: var(--content-gray-dark);
+  color: var(--content-primary);
+  font-size: var(--font-size-m);
+  font-family: var(--font-family);
+}
+
+.content:focus-within .cell.active {
+  outline: var(--border-secondary);
+}
+
+.content:focus-within .error .cell.active {
+  outline: var(--spacing-xs) solid var(--red);
+}
+
+.error .cell {
+  outline: var(--spacing-xs) solid var(--red);
+}
+
+.input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}

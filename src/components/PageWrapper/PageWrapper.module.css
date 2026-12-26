@@ -1,0 +1,17 @@
+.container {
+  padding-top: var(--control-size-header);
+}
+
+.content {
+  gap: var(--spacing-s);
+  padding: var(--spacing-s);
+  padding-left: max(var(--spacing-s), env(safe-area-inset-left));
+  padding-right: max(var(--spacing-s), env(safe-area-inset-right));
+  padding-bottom: max(var(--spacing-s), env(safe-area-inset-bottom));
+}
+
+.container,
+.content {
+  display: flex;
+  flex-direction: column;
+}

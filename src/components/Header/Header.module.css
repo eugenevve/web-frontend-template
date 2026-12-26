@@ -1,0 +1,23 @@
+.container {
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-m);
+  width: 100%;
+  height: var(--control-size-header);
+  padding: var(--spacing-s);
+  padding-left: max(var(--spacing-s), env(safe-area-inset-left));
+  padding-right: max(var(--spacing-s), env(safe-area-inset-right));
+  border-bottom: var(--border-primary);
+  background: var(--background-secondary);
+  z-index: var(--z-base);
+}
+
+.logo {
+  display: flex;
+  width: var(--spacing-xl);
+  height: var(--spacing-xl);
+  fill: var(--content-primary);
+}

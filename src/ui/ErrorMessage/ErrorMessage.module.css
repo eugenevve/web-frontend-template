@@ -1,0 +1,6 @@
+.container {
+  width: fit-content;
+  color: var(--red);
+  font-size: var(--font-size-s);
+  cursor: text;
+}

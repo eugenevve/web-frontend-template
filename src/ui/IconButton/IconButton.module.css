@@ -1,0 +1,4 @@
+.container {
+  max-width: var(--control-size-action);
+  min-width: var(--control-size-action);
+}

@@ -1,0 +1,23 @@
+.container {
+  position: relative;
+  width: 100%;
+  animation: toast var(--transition);
+}
+
+@keyframes toast {
+  from {
+    opacity: 0;
+    transform: translateY(100px) scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .container {
+    animation: none;
+  }
+}
