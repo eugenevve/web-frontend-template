@@ -1,0 +1,110 @@
+@font-face {
+  font-family: Nunito;
+  src: url("../public/fonts/Nunito-SemiBold.ttf") format("truetype");
+}
+
+:root {
+  /* main-color */
+  --black-primary: #0a0a0a;
+  --black-secondary: #121212;
+  --white-primary: #f7f7f7;
+  --white-secondary: #f0f0f0;
+
+  /* light-color */
+  --light-gray-primary: #e6e6e6;
+  --light-gray-secondary: #a8a8a8;
+
+  /* dark-color */
+  --dark-gray-primary: #262626;
+  --dark-gray-secondary: #5e5e5e;
+
+  /* status colors */
+  --green: #30c052;
+  --yellow: #ffca1d;
+  --red: #ff5558;
+
+  /* blackout-color */
+  --blackout: rgb(0 0 0 / 70%);
+
+  /* opacity */
+  --opacity-disabled: 0.6;
+
+  /* spacing */
+  --spacing-xs: 2px;
+  --spacing-s: 5px;
+  --spacing-m: 10px;
+  --spacing-l: 15px;
+  --spacing-xl: 20px;
+
+  /* size-elements */
+  --control-size-header: 44px;
+  --control-size-action: 34px;
+  --control-size-choice: 20px;
+  --outline-offset: -2px;
+  --line-height: 1.5;
+
+  /* z-index */
+  --z-base: 1;
+  --z-tooltip: 2;
+  --z-toast: 3;
+
+  /* border */
+  --border-primary: var(--spacing-xs) solid var(--content-gray-dark);
+  --border-secondary: var(--spacing-xs) solid var(--content-gray-light);
+
+  /* fonts-size */
+  --font-size-s: 14px;
+  --font-size-m: 16px;
+  --font-size-l: 18px;
+  --font-size-xl: 24px;
+
+  /* font-family */
+  --font-family: "Nunito";
+
+  /* transition */
+  --transition: 200ms;
+}
+
+[data-theme="dark"] {
+  /* backgrounds */
+  --background-primary: var(--black-primary);
+  --background-secondary: var(--black-secondary);
+
+  /* contents */
+  --content-primary: var(--white-primary);
+  --content-gray-dark: var(--dark-gray-primary);
+  --content-gray-light: var(--dark-gray-secondary);
+}
+
+[data-theme="light"] {
+  /* backgrounds */
+  --background-primary: var(--white-primary);
+  --background-secondary: var(--white-secondary);
+
+  /* contents */
+  --content-primary: var(--black-primary);
+  --content-gray-dark: var(--light-gray-primary);
+  --content-gray-light: var(--light-gray-secondary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background-primary);
+  color: var(--content-primary);
+  font-family: var(--font-family);
+  -webkit-tap-highlight-color: transparent;
+  /* stylelint-disable-next-line property-no-vendor-prefix */
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (width <= 1024px) {
+  :root {
+    --control-size-header: 48px;
+    --control-size-action: 40px;
+    --control-size-choice: 26px;
+  }
+}
