@@ -1,0 +1,11 @@
+#browser-outdated {
+  display: none;
+}
+
+html.is-outdated #root {
+  display: none;
+}
+
+html.is-outdated #browser-outdated {
+  display: block;
+}
