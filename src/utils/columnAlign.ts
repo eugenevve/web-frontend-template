@@ -1,4 +1,4 @@
-import { IAlign, IHeader } from "@app/ui/Table/Table.types";
+import { IAlign, IHeader } from "@app/ui/Table/components/TableHeader/TableHeader.types";
 
 export const getColumnAlignments = (header: IHeader[][]): IAlign[] => {
   const grid: (IHeader | undefined)[][] = [];
