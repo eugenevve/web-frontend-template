@@ -1,15 +1,8 @@
 import { ReactNode } from "react";
 
+import { IHeader } from "./components/TableHeader/TableHeader.types";
+
 export interface ITable {
-  header?: IHeader[][];
-  content?: ReactNode[][];
+  header: IHeader[][];
+  content: ReactNode[][];
 }
-
-export interface IHeader {
-  title: string;
-  align?: IAlign;
-  colSpan?: number;
-  rowSpan?: number;
-}
-
-export type IAlign = "left" | "center" | "right";

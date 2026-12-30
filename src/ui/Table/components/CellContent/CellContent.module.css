@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.container[data-align="left"] {
+  justify-content: flex-start;
+}
+
+.container[data-align="right"] {
+  justify-content: flex-end;
+}
+
+.content {
+  display: flex;
+  justify-content: inherit;
+  width: 100%;
+}

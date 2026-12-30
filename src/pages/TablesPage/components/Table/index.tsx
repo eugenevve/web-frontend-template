@@ -1,5 +1,6 @@
+import { Button } from "@app/ui/Button";
 import { Table } from "@app/ui/Table";
-import { IHeader } from "@app/ui/Table/Table.types";
+import { IHeader } from "@app/ui/Table/components/TableHeader/TableHeader.types";
 import { FC } from "react";
 
 export const TableComponent: FC = () => {
@@ -21,7 +22,14 @@ export const TableComponent: FC = () => {
   ];
 
   const CONTENT = [
-    ["Ivan", 25, "Moscow", "$1,250", "$250", "$250"],
+    [
+      <Button key="button">Button</Button>,
+      <Button key="button">Button</Button>,
+      <Button key="button">Button</Button>,
+      <Button key="button">Button</Button>,
+      <Button key="button">Button</Button>,
+      <Button key="button">Button</Button>,
+    ],
     ["Peter", 30, "Saint Petersburg", "$1,875", "$375", "$375"],
     ["Anna", 22, "Kazan", "$1,188", "$188", "$188"],
     ["Maria", 28, "Novosibirsk", "$1,750", "$313", "$313"],

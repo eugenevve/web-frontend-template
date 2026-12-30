@@ -9,31 +9,3 @@
   width: 100%;
   border-collapse: collapse;
 }
-
-.header {
-  padding: var(--spacing-m);
-  background: var(--background-secondary);
-  border-right: var(--border-primary);
-  border-bottom: var(--border-primary);
-}
-
-.header:last-child {
-  border-right: none;
-}
-
-.row:not(:last-child) {
-  border-bottom: var(--border-primary);
-}
-
-.row:hover {
-  background: var(--background-secondary);
-}
-
-.cell {
-  padding: var(--spacing-m);
-}
-
-.header:not(:last-child),
-.cell:not(:last-child) {
-  border-right: var(--border-primary);
-}

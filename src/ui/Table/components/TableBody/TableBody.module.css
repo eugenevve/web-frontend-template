@@ -1,0 +1,15 @@
+.row:not(:last-child) {
+  border-bottom: var(--border-primary);
+}
+
+.row:hover {
+  background: var(--background-secondary);
+}
+
+.cell {
+  padding: var(--spacing-m);
+}
+
+.cell:not(:last-child) {
+  border-right: var(--border-primary);
+}

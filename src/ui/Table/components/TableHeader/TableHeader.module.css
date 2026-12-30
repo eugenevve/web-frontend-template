@@ -1,0 +1,14 @@
+.header {
+  padding: var(--spacing-m);
+  background: var(--background-secondary);
+  border-right: var(--border-primary);
+  border-bottom: var(--border-primary);
+}
+
+.header:last-child {
+  border-right: none;
+}
+
+.header:not(:last-child) {
+  border-right: var(--border-primary);
+}
